@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <listeners>
+    <listener class-name="ExtentReport.listeners"/>
+    <listener class-name="ExtentReport.My_Annotation_Transformer"/>
+  </listeners>
+  <test thread-count="5" name="Test(failed)">
+    <classes>
+      <class name="TestCases_New_Full_Center_Create_Flow.TC_Complete_Service_Center_Flow">
+        <methods>
+          <include name="TC_Center_Login_From_Mail"/>
+          <include name="Active_Center_Login"/>
+          <include name="Close"/>
+          <include name="afterMethod1"/>
+          <include name="afterMethod"/>
+          <include name="invoke_driver"/>
+          <include name="Submit_Service_Center_Form"/>
+          <include name="LMD_66_Batch_Management"/>
+          <include name="TC_Request_Approved"/>
+          <include name="pageobject"/>
+          <include name="TC_Assessment_Approval"/>
+          <include name="Apply_For_Training"/>
+        </methods>
+      </class> <!-- TestCases_New_Full_Center_Create_Flow.TC_Complete_Service_Center_Flow -->
+      <class name="TC_Super_Admin.TC_Super_Admin_Constituency">
+        <methods>
+          <include name="Close"/>
+          <include name="afterMethod1"/>
+          <include name="afterMethod"/>
+          <include name="invoke_driver"/>
+          <include name="LMD_74_Constituency_Master"/>
+          <include name="pageobject"/>
+        </methods>
+      </class> <!-- TC_Super_Admin.TC_Super_Admin_Constituency -->
+      <class name="TC_Super_Admin.TC_Super_Admin_Caste">
+        <methods>
+          <include name="Close"/>
+          <include name="afterMethod1"/>
+          <include name="afterMethod"/>
+          <include name="invoke_driver"/>
+          <include name="pageobject"/>
+          <include name="TC_LMD_1000_Caste_Curd"/>
+        </methods>
+      </class> <!-- TC_Super_Admin.TC_Super_Admin_Caste -->
+      <class name="LMD_AIO_TestCases.LMD_TC_Login_Super_Admin">
+        <methods>
+          <include name="Close"/>
+          <include name="afterMethod1"/>
+          <include name="afterMethod"/>
+          <include name="invoke_driver"/>
+          <include name="LMD_TC_76_Display_All_States"/>
+          <include name="Start"/>
+          <include name="pageobject"/>
+        </methods>
+      </class> <!-- LMD_AIO_TestCases.LMD_TC_Login_Super_Admin -->
+      <class name="TC_Super_Admin.TC_Super_Admin_PinCode">
+        <methods>
+          <include name="Close"/>
+          <include name="afterMethod1"/>
+          <include name="LMD_79_Pincode_Master"/>
+          <include name="afterMethod"/>
+          <include name="invoke_driver"/>
+          <include name="pageobject"/>
+        </methods>
+      </class> <!-- TC_Super_Admin.TC_Super_Admin_PinCode -->
+      <class name="TC_Oem.TC_Oem_Designation">
+        <methods>
+          <include name="Close"/>
+          <include name="afterMethod1"/>
+          <include name="afterMethod"/>
+          <include name="invoke_driver"/>
+          <include name="pageobject"/>
+          <include name="LMD_71_Designation_Master"/>
+        </methods>
+      </class> <!-- TC_Oem.TC_Oem_Designation -->
+      <class name="TC_Regional_Partner.TC_Regional_partners_List">
+        <methods>
+          <include name="Close"/>
+          <include name="afterMethod1"/>
+          <include name="afterMethod"/>
+          <include name="invoke_driver"/>
+          <include name="pageobject"/>
+          <include name="LMD__224_Regional_Login_Second_User_From_Mail"/>
+        </methods>
+      </class> <!-- TC_Regional_Partner.TC_Regional_partners_List -->
+      <class name="TC_Oem.TC_OEM_Employee_Master">
+        <methods>
+          <include name="Close"/>
+          <include name="LMD_71_Employee_Master"/>
+          <include name="afterMethod1"/>
+          <include name="afterMethod"/>
+          <include name="invoke_driver"/>
+          <include name="pageobject"/>
+        </methods>
+      </class> <!-- TC_Oem.TC_OEM_Employee_Master -->
+      <class name="TC_Main_Site.TC_Main_Site_Inquiry_Form">
+        <methods>
+          <include name="Close"/>
+          <include name="Submit_Service_Center_Form"/>
+          <include name="afterMethod1"/>
+          <include name="afterMethod"/>
+          <include name="invoke_driver"/>
+          <include name="pageobject"/>
+        </methods>
+      </class> <!-- TC_Main_Site.TC_Main_Site_Inquiry_Form -->
+      <class name="TC_TIC_Center_Body.TC_Central_Body_Quota_Schemes">
+        <methods>
+          <include name="Close"/>
+          <include name="afterMethod1"/>
+          <include name="afterMethod"/>
+          <include name="invoke_driver"/>
+          <include name="LMD_1041_Schemes_Master"/>
+          <include name="pageobject"/>
+        </methods>
+      </class> <!-- TC_TIC_Center_Body.TC_Central_Body_Quota_Schemes -->
+      <class name="TestCases_New_Full_Center_Create_Flow.TC_Complete_Training_Center_Flow">
+        <methods>
+          <include name="LMD_64_Training_Center_Register_From_Mail"/>
+          <include name="LMD_847_Inquiry_Form"/>
+          <include name="Training_Center_Request_Approved_OEM"/>
+          <include name="Close"/>
+          <include name="afterMethod1"/>
+          <include name="afterMethod"/>
+          <include name="invoke_driver"/>
+          <include name="TC_Training_Center_Login_From_Mail"/>
+          <include name="pageobject"/>
+          <include name="Training_Center_Payment_Status_managed"/>
+          <include name="Training_Center_Masters"/>
+        </methods>
+      </class> <!-- TestCases_New_Full_Center_Create_Flow.TC_Complete_Training_Center_Flow -->
+      <class name="TC_Training_Center.TC_Training_Center_Employees">
+        <methods>
+          <include name="Close"/>
+          <include name="afterMethod1"/>
+          <include name="afterMethod"/>
+          <include name="invoke_driver"/>
+          <include name="pageobject"/>
+          <include name="Test_Training_Employees"/>
+        </methods>
+      </class> <!-- TC_Training_Center.TC_Training_Center_Employees -->
+      <class name="TC_Super_Admin.TC_Super_Admin_Districts">
+        <methods>
+          <include name="Close"/>
+          <include name="afterMethod1"/>
+          <include name="afterMethod"/>
+          <include name="invoke_driver"/>
+          <include name="pageobject"/>
+          <include name="LMD_77_Distrit_Master"/>
+        </methods>
+      </class> <!-- TC_Super_Admin.TC_Super_Admin_Districts -->
+      <class name="TC_Super_Admin.TC_Super_Admin_States">
+        <methods>
+          <include name="Close"/>
+          <include name="LMD_76_State_Master"/>
+          <include name="afterMethod1"/>
+          <include name="afterMethod"/>
+          <include name="invoke_driver"/>
+          <include name="pageobject"/>
+        </methods>
+      </class> <!-- TC_Super_Admin.TC_Super_Admin_States -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->

@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+<listeners>
+		<listener class-name="ExtentReport.listeners" />
+		<listener
+			class-name="ExtentReport.My_Annotation_Transformer" />
+	</listeners>
+  <test thread-count="5" name="Test">
+    <classes>
+
+			<class name="TC_Oem.TC_Oem_Change_password" />
+     		<class name="TC_Oem.TC_OEM_Trainings" />
+			<class name="TC_Oem.TC_OEM_Department" />
+			<class name="TC_Oem.TC_OEM_Fee_Structure" />
+			<class name="TC_Oem.TC_OEM_Equipment" />
+			<class name="TC_Oem.TC_OEM_Agreement" />
+			<class name="TC_Oem.TC_Oem_Designation" />
+			<class name="TC_Oem.TC_OEM_Roles" />
+			<class name="TC_Oem.TC_OEM_Batch_Management" />
+			<class name="TC_Oem.TC_OEM_Employee_Master" />
+			<class name="TC_Oem.TC_OEM_Documents" />
+			
+			<class name="TC_Main_Site.TC_Main_Site_Inquiry_Form" />
+
+			<class name="TC_Regional_Partner.TC_Regional_partners_List" />
+
+		    <class name="TC_Training_Center.TC_Training_Center_Employees"/>
+			
+			<class name="TC_TIC_Center_Body.TC_Central_Body_Employee" />
+			<class name="TC_TIC_Center_Body.TC_Center_Body_Roles" />
+			<class name="TC_TIC_Center_Body.TC_Central_Body_Department" />
+			<class name="TC_TIC_Center_Body.TC_Central_Body__Change_Password" />
+			<class name="TC_TIC_Center_Body.TC_Central_Body_Designation" />
+			<class name="TC_TIC_Center_Body.TC_Central_Body_Quota_Schemes"/>
+			<class name="TC_TIC_Center_Body.TC_Central_Body_Reasons"/>
+			<class name="TC_TIC_Center_Body.TC_Central_Body_Costs"/>
+			<class name="TC_TIC_Center_Body.TC_Central_Body_Quota_Grand_Master"/>
+
+			<class name="LMD_AIO_TestCases.LMD_TC_Login_Super_Admin" />
+			<class name="TC_Super_Admin.TC_Super_Admin_Course" />
+			<class name="TC_Super_Admin.TC_Super_Admin_PinCode" />
+			<class name="TC_Super_Admin.TC_Super_Admin_Cities" />
+			<class name="TC_Super_Admin.TC_Super_Admin_Districts" />
+			<class name="TC_Super_Admin.TC_Super_Admin_Zones" />
+			<class name="TC_Super_Admin.TC_Super_Admin_States" />
+			<class name="TC_Super_Admin.TC_Super_Admin_Constituency" />
+			<class name="TC_Super_Admin.TC_Super_Admin_Caste" />
+
+			<class name="TestCases_New_Full_Center_Create_Flow.TC_Complete_Training_Center_Flow" />
+			
+      		<class name="TestCases_New_Full_Center_Create_Flow.TC_Complete_Service_Center_Flow"/>
+      		
+      		
+      		
+      		
+			
+     <!--<class name="TC_parallel_Testcases.TC_Parallel_Register"></class>
+      <class name="TC_parallel_Testcases.TC_Parallel_Register"></class>
+      <class name="TC_parallel_Testcases.TC_Parallel_Inquiry"></class>
+      <class name="TC_parallel_Testcases.TC_Parallel_Inquiry"></class>-->
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
